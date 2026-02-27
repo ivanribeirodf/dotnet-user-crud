@@ -78,6 +78,9 @@ Após iniciar a aplicação:
 
 http://localhost:5000/swagger
 
+<img width="1435" height="757" alt="image" src="https://github.com/user-attachments/assets/45825d33-ea40-4895-8708-10a8142d9ca6" />
+
+
 ------------------------------------------------------------------------
 
 ## 📌 Endpoints Disponíveis
